@@ -1,7 +1,7 @@
 url: mail.fef.moe
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-27T18:16:42.688Z
+status: up
+code: 200
+responseTime: 113
+lastUpdated: 2026-12-27T22:24:32.106Z
 startTime: 2021-10-05T18:03:48.000Z
 generator: Upptime <https://github.com/upptime/upptime>
